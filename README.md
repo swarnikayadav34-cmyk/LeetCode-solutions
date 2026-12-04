@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1096-brace-expansion-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Backtracking
@@ -46,16 +48,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Sorting
 |  |
 | ------- |
 | [1096-brace-expansion-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1096-brace-expansion-ii) |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Array
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -105,4 +110,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Depth-First Search
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
+## Union-Find
+|  |
+| ------- |
+| [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 <!---LeetCode Topics End-->
