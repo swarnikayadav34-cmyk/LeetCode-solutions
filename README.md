@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3498-reverse-degree-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1096-brace-expansion-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Breadth-First Search
 |  |
 | ------- |
