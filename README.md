@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Bracket Sequences
 |  |
@@ -96,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2778-sum-of-squares-of-special-elements](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3886-sum-of-sortable-integers) |
 ## Binary Indexed Tree
 |  |
