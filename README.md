@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1096-brace-expansion-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
@@ -131,4 +133,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2262-total-appeal-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
