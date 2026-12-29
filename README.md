@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2333-minimum-sum-of-squared-difference](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3886-sum-of-sortable-integers](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3886-sum-of-sortable-integers) |
@@ -137,4 +138,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2262-total-appeal-of-a-string](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/2262-total-appeal-of-a-string) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/swarnikayadav34-cmyk/LeetCode-solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
